@@ -13,5 +13,6 @@
         <property name="hbm2ddl.auto">update</property>
         <mapping class="com.example.Registration"/>
         <mapping class="com.example.Categories"/>
+        <mapping class="com.example.Addtransaction"/>
     </session-factory>
 </hibernate-configuration>
